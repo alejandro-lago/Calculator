@@ -86,6 +86,13 @@ body {
     font-size: 30px;
 }
 
+.key:hover {
+    border: 8px solid rgba(255, 255, 255, 0.40);
+    box-shadow: 0px 4px 2px 6px rgb(0 0 0 / 0.5);
+    background-color: rgb(10, 10, 10);
+    color: gray;
+}
+
 #operators {
     flex: 1;
     display: flex;
